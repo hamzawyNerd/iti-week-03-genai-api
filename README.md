@@ -37,7 +37,7 @@ week-3/
 1. Clone the repository:
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone "https://github.com/hamzawyNerd/iti-week-03-genai-api.git"
 cd week-3
 ```
 
